@@ -38,7 +38,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
 
       - name: Scan vendored JavaScript for known vulnerabilities
-        run: npx --yes retire@5 --path javascripts --outputformat text
+        run: npx --yes retire@6 --path javascripts --outputformat text
